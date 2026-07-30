@@ -1,0 +1,13 @@
+{
+  // Config del Worker que sirve ncaicedo.dev (estático puro)
+  "name": "ncaicedo-dev",
+  "compatibility_date": "2026-07-30",
+  "assets": {
+    "directory": "./"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "ncaicedo.dev", "custom_domain": true },
+    { "pattern": "www.ncaicedo.dev", "custom_domain": true }
+  ]
+}
