@@ -10,7 +10,7 @@
     es: {
       'skip': 'Saltar al contenido',
       'hero.role': 'Fullstack Lead · 10+ años construyendo productos',
-      'hero.pitch': 'Microservicios, arquitecturas event-driven y equipos que entregan. Hoy lidero desarrollo AI-first con Claude Code, agentes y servidores MCP.',
+      'hero.pitch': 'Construyo plataformas que escalan y lidero los equipos que las hacen posibles. Hoy la IA es un miembro más de mi equipo: desarrollo AI-first con Claude Code, agentes y servidores MCP.',
       'hero.location': 'base: España · remote-friendly',
       'nav.about': 'sobre-mi',
       'nav.exp': 'experiencia',
@@ -68,7 +68,7 @@
     en: {
       'skip': 'Skip to content',
       'hero.role': 'Fullstack Lead · 10+ years building products',
-      'hero.pitch': 'Microservices, event-driven architectures and teams that ship. Currently leading AI-first development with Claude Code, agents and MCP servers.',
+      'hero.pitch': 'I build platforms that scale and lead the teams that make them possible. Today AI is one more member of my team: AI-first development with Claude Code, agents and MCP servers.',
       'hero.location': 'based in Spain · remote-friendly',
       'nav.about': 'about-me',
       'nav.exp': 'experience',

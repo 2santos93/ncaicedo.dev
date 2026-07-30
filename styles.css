@@ -1,4 +1,6 @@
-/* nelson-dev — terminal session. Tokens en DESIGN.md */
+/* nelson-dev — terminal session. Tokens en DESIGN.md.
+   Mobile-first: en móvil el terminal es fullscreen (como una app);
+   la ventana flotante sobre escritorio es la mejora de desktop. */
 
 :root {
   --desk: #05070c;
@@ -23,17 +25,14 @@ html { scroll-behavior: smooth; }
 }
 
 body {
-  background:
-    radial-gradient(120% 90% at 50% 0%, #0a101c 0%, var(--desk) 60%),
-    var(--desk);
+  background: var(--desk);
   color: var(--text);
   font-family: var(--mono);
   font-variant-ligatures: none;
   font-size: 15px;
   font-size-adjust: from-font;
   line-height: 1.7;
-  min-height: 100vh;
-  padding: clamp(0.75rem, 3vw, 3rem) clamp(0.5rem, 3vw, 2rem) clamp(2rem, 6vw, 5rem);
+  min-height: 100svh;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -55,24 +54,20 @@ a { color: var(--cyan); text-underline-offset: 0.25em; }
 a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
-/* ---------- Ventana ---------- */
+/* ---------- Ventana: fullscreen en móvil ---------- */
 
 .window {
-  max-width: 62rem;
-  margin-inline: auto;
   background: var(--term);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
-  overflow: clip;
+  min-height: 100svh;
 }
 
 .titlebar {
   position: sticky; top: 0; z-index: 5;
   display: flex; align-items: center; gap: 1rem;
+  justify-content: space-between;
   background: var(--term-raised);
   border-bottom: 1px solid var(--border);
-  padding: 0.6rem 1rem;
+  padding: 0.5rem 0.9rem;
 }
 
 .traffic { display: flex; gap: 0.5rem; flex-shrink: 0; }
@@ -82,6 +77,7 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .tl-green { background: #33c748; }
 
 .titlebar-title {
+  display: none;
   flex: 1; text-align: center;
   color: var(--dim); font-size: 0.8125rem;
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
@@ -101,10 +97,10 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 /* ---------- Sesión ---------- */
 
 .session {
-  padding: clamp(1.25rem, 4vw, 3rem) clamp(1rem, 4vw, 3.25rem);
+  padding: 1.5rem 1.1rem 1rem;
 }
 
-.block + .block { margin-top: clamp(3rem, 7vw, 4.5rem); }
+.block + .block { margin-top: 3rem; }
 .block { scroll-margin-top: 4.5rem; }
 
 .cmd {
@@ -123,7 +119,7 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
   @keyframes blink { 50% { opacity: 0; } }
 }
 
-.output { margin-top: 0.9rem; padding-left: clamp(0rem, 2vw, 1.25rem); }
+.output { margin-top: 0.9rem; }
 
 .comment { color: var(--dim); }
 .dim { color: var(--dim); }
@@ -150,8 +146,8 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 
 .hero .comment { margin-top: 0.9rem; }
 
-.hero-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1.6rem; }
-.hero-nav a { font-weight: 600; }
+.hero-nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin-top: 1.6rem; }
+.hero-nav a { font-weight: 600; padding-block: 0.25rem; }
 
 /* ---------- git log ---------- */
 
@@ -160,12 +156,19 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
   margin-left: 0.3rem;
 }
 
-.commit { padding: 0 0 0 clamp(0.9rem, 3vw, 1.6rem); position: relative; }
+.commit { padding: 0 0 0 0.9rem; position: relative; }
 .commit + .commit { margin-top: 1.4rem; }
 .commit[open] + .commit, .commit[open] { margin-top: 2rem; }
 .commit[open]:first-child { margin-top: 0; }
 
-.commit summary { list-style: none; cursor: pointer; border-radius: 4px; }
+.commit::before {
+  content: "";
+  position: absolute; left: -4px; top: 0.55em;
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--yellow);
+}
+
+.commit summary { list-style: none; cursor: pointer; border-radius: 4px; padding-block: 0.3rem; }
 .commit summary::-webkit-details-marker { display: none; }
 .commit summary:hover { background: rgba(30, 41, 57, 0.45); }
 
@@ -180,13 +183,6 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .show-url .gitkey { color: var(--dim); }
 
 .exp-hint { margin-top: 0.6rem; margin-bottom: 1.2rem; font-size: 0.8125rem; }
-
-.commit::before {
-  content: "";
-  position: absolute; left: -4px; top: 0.55em;
-  width: 7px; height: 7px; border-radius: 50%;
-  background: var(--yellow);
-}
 
 .commit-line { font-size: 1rem; font-weight: 400; line-height: 1.6; }
 .graph { color: var(--dim); }
@@ -226,29 +222,6 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .tree-list ul li::before { content: "│"; position: absolute; left: -1.1rem; color: var(--border); }
 .tree-count { margin-top: 1rem; }
 
-/* ---------- contacto / exit ---------- */
-
-.linkedin-link {
-  display: inline-block;
-  margin-top: 1rem;
-  padding: 0.7rem 1.1rem;
-  border: 1px solid var(--cyan);
-  border-radius: 4px;
-  font-weight: 600;
-  text-decoration: none;
-}
-.linkedin-link:hover, .linkedin-link:focus-visible { background: var(--cyan); color: var(--term); }
-
-.exit {
-  padding: 0 clamp(1rem, 4vw, 3.25rem) clamp(1.5rem, 4vw, 3rem);
-  margin-top: clamp(1.75rem, 4vw, 2rem);
-}
-.exit .process-done { color: var(--dim); margin-top: 0.3rem; }
-.exit .colophon { color: var(--dim); font-size: 0.8125rem; margin-top: 1.2rem; }
-
-.prose p + p { margin-top: 0.8rem; }
-.prose { max-width: 68ch; }
-
 /* ---------- markdown crudo (cat about.md) ---------- */
 
 .md-h { font-weight: 800; margin-bottom: 0.8rem; }
@@ -258,6 +231,29 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .md-list li + li { margin-top: 0.55rem; }
 .md-list li::before { content: "-"; position: absolute; left: 0; color: var(--green); }
 .md-list strong { color: var(--cyan); font-weight: 600; }
+
+/* ---------- contacto / exit ---------- */
+
+.linkedin-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid var(--cyan);
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.linkedin-link:hover, .linkedin-link:focus-visible { background: var(--cyan); color: var(--term); }
+
+.exit {
+  padding: 0 1.1rem 2rem;
+  margin-top: 2rem;
+}
+.exit .process-done { color: var(--dim); margin-top: 0.3rem; }
+.exit .colophon { color: var(--dim); font-size: 0.8125rem; margin-top: 1.2rem; }
+
+.prose p + p { margin-top: 0.8rem; }
+.prose { max-width: 68ch; }
 
 /* ---------- Motion: tipeo del hero ---------- */
 
@@ -293,11 +289,35 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
   }
 }
 
-/* ---------- Responsive ---------- */
+/* ---------- Desktop: la ventana flota sobre el escritorio ---------- */
 
-@media (max-width: 640px) {
-  body { padding-inline: 0.4rem; }
-  .titlebar-title { display: none; }
-  .titlebar { justify-content: space-between; }
-  .commit ul { max-width: none; }
+@media (min-width: 720px) {
+  body {
+    background:
+      radial-gradient(120% 90% at 50% 0%, #0a101c 0%, var(--desk) 60%),
+      var(--desk);
+    padding: clamp(1.5rem, 3vw, 3rem) clamp(1rem, 3vw, 2rem) clamp(2.5rem, 6vw, 5rem);
+  }
+
+  .window {
+    max-width: 62rem;
+    min-height: 0;
+    margin-inline: auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    overflow: clip;
+  }
+
+  .titlebar { padding: 0.6rem 1rem; }
+  .titlebar-title { display: block; }
+
+  .session { padding: clamp(2rem, 4vw, 3rem) clamp(2rem, 4vw, 3.25rem); }
+  .block + .block { margin-top: clamp(3.5rem, 7vw, 4.5rem); }
+
+  .output { padding-left: 1.25rem; }
+  .gitlog { margin-left: 0.3rem; }
+  .commit { padding-left: 1.6rem; }
+
+  .exit { padding: 0 clamp(2rem, 4vw, 3.25rem) clamp(1.5rem, 4vw, 3rem); }
 }
