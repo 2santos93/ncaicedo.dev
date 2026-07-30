@@ -6,9 +6,10 @@ OWN-WORLD: Ventana macOS sobre escritorio #05070c; terminal #0d1420; texto
 #c9d4e3; prompt verde #5cf08c, cyan #67e0f5, amarillo git #e8d576, magenta
 decoraciones; JetBrains Mono; chips ANSI de borde 1px.
 STORY: El visitante "lee la sesión": whoami → quién es, cat about.md → qué
-hace, git log → carrera, tree → stack, open linkedin → actúa.
-FIRST VIEWPORT: Titlebar con toggle LANG; prompt tipeando `whoami`; banner
-ASCII NELSON en verde; rol + pitch; nav ./experiencia ./stack ./contacto.
+hace, git log → carrera (cada commit se expande como git show), tree →
+stack, open linkedin → actúa.
+FIRST VIEWPORT: Titlebar con toggle LANG; prompt tipeando `whoami | figlet`;
+banner ASCII NELSON en verde; rol + pitch; nav ./experiencia ./stack ./contacto.
 FORM: Sesión de shell single-scroll, dirección pinned por el usuario en
 brainstorming (terminal dark, monospace, verde/cyan); sin tournament.
 -->
@@ -73,89 +74,150 @@ brainstorming (terminal dark, monospace, verde/cyan); sin tournament.
       <section class="block reveal" id="about" aria-labelledby="about-h">
         <h2 class="cmd" id="about-h"><span class="prompt" aria-hidden="true">nelson@dev:~$</span> <span class="cmd-text">cat about.md</span><span class="sr-only"> — <span data-i18n="sr.about">Sobre mí</span></span></h2>
         <div class="output prose">
-          <p class="comment" aria-hidden="true"># about.md</p>
-          <p data-i18n="about.p1">Ingeniero de Sistemas con más de 10 años desarrollando productos para fintech, e-commerce y redes sociales. He liderado equipos de backend y frontend, trabajando codo a codo con Arquitectura, QA, Producto y Negocio para convertir requerimientos complejos en software mantenible.</p>
-          <p data-i18n="about.p2">Los últimos años he liderado la adopción de un modelo de desarrollo AI-first: Claude Code, agentes especializados, skills reutilizables y servidores MCP, con controles de calidad de verdad: revisión humana, testing, CI/CD y principios SOLID y Clean Code.</p>
+          <p class="md-h"><span class="md-tok" aria-hidden="true"># </span>Nelson Caicedo</p>
+          <p data-i18n="about.p1">Ingeniero de Sistemas con más de 10 años construyendo productos para fintech, e-commerce y redes sociales. Convierto requerimientos complejos en software mantenible, y equipos buenos en equipos que entregan.</p>
+          <ul class="md-list">
+            <li><span class="md-tok" aria-hidden="true">**</span><strong data-i18n="about.k1">liderazgo:</strong><span class="md-tok" aria-hidden="true">**</span> <span data-i18n="about.v1">equipos de backend y frontend, internacionales y transversales con Arquitectura, QA, Producto y Negocio.</span></li>
+            <li><span class="md-tok" aria-hidden="true">**</span><strong data-i18n="about.k2">arquitectura:</strong><span class="md-tok" aria-hidden="true">**</span> <span data-i18n="about.v2">microservicios, sistemas event-driven, microfrontends y plataformas cloud escalables en AWS y GCP.</span></li>
+            <li><span class="md-tok" aria-hidden="true">**</span><strong data-i18n="about.k3">ai-first:</strong><span class="md-tok" aria-hidden="true">**</span> <span data-i18n="about.v3">adopción real de Claude Code, agentes especializados, skills y servidores MCP, con revisión humana, testing y CI/CD.</span></li>
+          </ul>
         </div>
       </section>
 
       <!-- ============ EXPERIENCE ============ -->
       <section class="block" id="experience" aria-labelledby="exp-h">
         <h2 class="cmd reveal" id="exp-h"><span class="prompt" aria-hidden="true">nelson@dev:~$</span> <span class="cmd-text">git log --graph --oneline</span><span class="sr-only"> — <span data-i18n="sr.exp">Experiencia profesional</span></span></h2>
+        <p class="comment exp-hint reveal"><span aria-hidden="true"># </span><span data-i18n="exp.hint">click en un commit para ver el detalle (git show)</span></p>
         <div class="output gitlog">
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">f7ab1e5</span> <span class="refs" aria-hidden="true">(<span class="ref-head">HEAD -&gt; main</span>, <span class="ref-tag">tag: ai-first</span>)</span> <span class="commit-role" data-i18n="job1.role">Líder Fullstack</span> @ <span class="commit-org"><a href="https://www.fluvip.com/" target="_blank" rel="noopener">Fluvip</a></span></h3>
-            <p class="meta"><span data-i18n="job1.dates">oct 2023 – jul 2026</span> · <span data-i18n="job1.loc">Argentina (remoto)</span></p>
-            <ul>
-              <li data-i18n="job1.b1">Lideré los equipos de backend y frontend de la plataforma y diseñé FluvipIA: un modelo de desarrollo AI-first con Claude Code, agentes especializados, skills y un servidor MCP propio.</li>
-              <li data-i18n="job1.b2">Integraciones con OpenAI y las APIs de Meta, TikTok, X y YouTube, con calidad respaldada por revisión humana, testing, CI/CD y principios SOLID.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>NestJS</span><span>Angular</span><span>GraphQL</span><span>PostgreSQL</span><span>AWS</span><span>Kubernetes</span><span>Claude Code</span><span>MCP</span></p>
-          </article>
+          <details class="commit reveal" open>
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">f7ab1e5</span> <span class="refs" aria-hidden="true">(<span class="ref-head">HEAD -&gt; main</span>, <span class="ref-tag">tag: ai-first</span>)</span> <span class="commit-role" data-i18n="job1.role">Líder Fullstack</span> @ <span class="commit-org">Fluvip</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job1.dates">oct 2023 – jul 2026</span> · <span data-i18n="job1.loc">Argentina (remoto)</span></p>
+              <ul>
+                <li data-i18n="job1.b1">Lideré los equipos de backend y frontend de la plataforma, coordinando el trabajo técnico con QA, Arquitectura, Producto y Negocio.</li>
+                <li data-i18n="job1.b2">Diseñé FluvipIA: un modelo de desarrollo AI-first con Claude Code, agentes especializados, skills reutilizables y un servidor MCP propio que da a los agentes acceso estructurado al contexto del proyecto.</li>
+                <li data-i18n="job1.b3">Integraciones con OpenAI y las APIs de Meta, TikTok, X y YouTube, con calidad respaldada por revisión humana, testing, CI/CD y principios SOLID.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>NestJS</span><span>Angular</span><span>GraphQL</span><span>PostgreSQL</span><span>AWS</span><span>Kubernetes</span><span>Claude Code</span><span>MCP</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://www.fluvip.com/" target="_blank" rel="noopener">fluvip.com</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">5ca11a9</span> <span class="refs" aria-hidden="true">(<span class="ref-branch">scalian/santander</span>)</span> <span class="commit-role" data-i18n="job2.role">Desarrollador Fullstack</span> @ <span class="commit-org"><a href="https://www.scalian-spain.es/" target="_blank" rel="noopener">Scalian</a> · <a href="https://www.bancosantander.es/particulares" target="_blank" rel="noopener">Santander</a></span></h3>
-            <p class="meta"><span data-i18n="job2.dates">dic 2025 – abr 2026</span> · <span data-i18n="job2.loc">España</span></p>
-            <ul>
-              <li data-i18n="job2.b1">Proyectos Jerarquías, LEM y FEM (equipo HMT) para banca: microservicios, microfrontends y comunicación orientada a eventos.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>NestJS</span><span>Angular</span><span>GraphQL</span><span>Neo4j</span><span>Docker</span><span>Kubernetes</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">5ca11a9</span> <span class="refs" aria-hidden="true">(<span class="ref-branch">scalian/santander</span>)</span> <span class="commit-role" data-i18n="job2.role">Desarrollador Fullstack</span> @ <span class="commit-org">Scalian · Santander</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job2.dates">dic 2025 – abr 2026</span> · <span data-i18n="job2.loc">España</span></p>
+              <ul>
+                <li data-i18n="job2.b1">Proyectos Jerarquías, LEM y FEM (equipo HMT) para banca: microservicios, microfrontends y comunicación orientada a eventos.</li>
+                <li data-i18n="job2.b2">GitHub Copilot como herramienta de apoyo para implementación, refactorización y generación de pruebas, manteniendo la revisión y validación técnica del código.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>NestJS</span><span>Angular</span><span>GraphQL</span><span>Neo4j</span><span>Docker</span><span>Kubernetes</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://www.scalian-spain.es/" target="_blank" rel="noopener">scalian-spain.es</a> · <a href="https://www.bancosantander.es/particulares" target="_blank" rel="noopener">bancosantander.es</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">d1c0e44</span> <span class="commit-role" data-i18n="job3.role">Desarrollador Fullstack</span> @ <span class="commit-org"><a href="https://exomindset.co/en/" target="_blank" rel="noopener">ExoMindset</a> · <a href="https://www.nikon.com/" target="_blank" rel="noopener">Nikon</a></span></h3>
-            <p class="meta"><span data-i18n="job3.dates">nov 2023 – mar 2024</span> · <span data-i18n="job3.loc">Estados Unidos</span></p>
-            <ul>
-              <li data-i18n="job3.b1">Migración del backend de e-commerce a Commercetools: microservicios de Product, Payment, Cart, Promotion y Shipping sobre API Gateway y Event Bus.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>TypeScript</span><span>Commercetools</span><span>GCP</span><span>Terraform</span><span>Cybersource</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">d1c0e44</span> <span class="commit-role" data-i18n="job3.role">Desarrollador Fullstack</span> @ <span class="commit-org">ExoMindset · Nikon</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job3.dates">nov 2023 – mar 2024</span> · <span data-i18n="job3.loc">Estados Unidos</span></p>
+              <ul>
+                <li data-i18n="job3.b1">Migración del backend de e-commerce a Commercetools: microservicios de Product, Payment, Cart, Promotion y Shipping sobre API Gateway y Event Bus.</li>
+                <li data-i18n="job3.b2">Junto a equipos de Estados Unidos, India y Argentina, integración con la API de Commercetools para toda la gestión del e-commerce.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>TypeScript</span><span>Commercetools</span><span>GCP</span><span>Terraform</span><span>Cybersource</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://exomindset.co/en/" target="_blank" rel="noopener">exomindset.co</a> · <a href="https://www.nikon.com/" target="_blank" rel="noopener">nikon.com</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">a2e1c07</span> <span class="commit-role" data-i18n="job4.role">Desarrollador Backend</span> @ <span class="commit-org"><a href="https://exomindset.co/en/" target="_blank" rel="noopener">ExoMindset</a> · <a href="https://store.adelco.cl/" target="_blank" rel="noopener">Adelco</a></span></h3>
-            <p class="meta"><span data-i18n="job4.dates">jul 2023 – nov 2023</span> · <span data-i18n="job4.loc">Chile</span></p>
-            <ul>
-              <li data-i18n="job4.b1">Backend de e-commerce y sales management con arquitectura MACH: microservicios, API-first, cloud-native y headless.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>NestJS</span><span>MongoDB</span><span>PostgreSQL</span><span>Cloud Functions</span><span>GCP</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">a2e1c07</span> <span class="commit-role" data-i18n="job4.role">Desarrollador Backend</span> @ <span class="commit-org">ExoMindset · Adelco</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job4.dates">jul 2023 – nov 2023</span> · <span data-i18n="job4.loc">Chile</span></p>
+              <ul>
+                <li data-i18n="job4.b1">Backend de e-commerce y sales management con arquitectura MACH: microservicios, API-first, cloud-native y headless.</li>
+                <li data-i18n="job4.b2">Desarrollo junto a equipos de España, Argentina y Chile para la plataforma de e-commerce, sales management y mobile.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>NestJS</span><span>MongoDB</span><span>PostgreSQL</span><span>Cloud Functions</span><span>GCP</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://exomindset.co/en/" target="_blank" rel="noopener">exomindset.co</a> · <a href="https://store.adelco.cl/" target="_blank" rel="noopener">store.adelco.cl</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">b4c7f21</span> <span class="refs" aria-hidden="true">(<span class="ref-tag">tag: monolith-to-microservices</span>)</span> <span class="commit-role" data-i18n="job5.role">Líder Fullstack</span> @ <span class="commit-org"><a href="https://exomindset.co/en/" target="_blank" rel="noopener">ExoMindset</a> · <a href="https://dminc.com/" target="_blank" rel="noopener">DMI</a> · <a href="https://www.walmartchile.cl/" target="_blank" rel="noopener">Walmart Chile</a></span></h3>
-            <p class="meta"><span data-i18n="job5.dates">sep 2021 – jun 2023</span> · <span data-i18n="job5.loc">Chile</span></p>
-            <ul>
-              <li data-i18n="job5.b1">Lideré el equipo NSI del MVP a producto: flujos de merchandise import, shipping y products, y reestructuración del monolito a microservicios junto a Arquitectura.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>Node.js</span><span>Next.js</span><span>React</span><span>Kafka</span><span>Fastify</span><span>SQL Server</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">b4c7f21</span> <span class="refs" aria-hidden="true">(<span class="ref-tag">tag: monolith-to-microservices</span>)</span> <span class="commit-role" data-i18n="job5.role">Líder Fullstack</span> @ <span class="commit-org">ExoMindset · DMI · Walmart Chile</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job5.dates">sep 2021 – jun 2023</span> · <span data-i18n="job5.loc">Chile</span></p>
+              <ul>
+                <li data-i18n="job5.b1">Lideré el equipo NSI del MVP a producto, y la reestructuración del monolito a microservicios junto a Arquitectura.</li>
+                <li data-i18n="job5.b2">Backend y frontend de los flujos de Merchandise Import, Shipping y Products, y todo el manejo de notificaciones de la plataforma.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>Node.js</span><span>Next.js</span><span>React</span><span>Kafka</span><span>Fastify</span><span>SQL Server</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://exomindset.co/en/" target="_blank" rel="noopener">exomindset.co</a> · <a href="https://dminc.com/" target="_blank" rel="noopener">dminc.com</a> · <a href="https://www.walmartchile.cl/" target="_blank" rel="noopener">walmartchile.cl</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">9e0d5ab</span> <span class="refs" aria-hidden="true">(<span class="ref-tag">tag: payments</span>)</span> <span class="commit-role" data-i18n="job6.role">Líder Fullstack</span> @ <span class="commit-org"><a href="https://geopagos.com/" target="_blank" rel="noopener">Geopagos</a></span></h3>
-            <p class="meta"><span data-i18n="job6.dates">feb 2020 – ago 2021</span> · <span data-i18n="job6.loc">Argentina</span></p>
-            <ul>
-              <li data-i18n="job6.b1">Payment Core para Banco de Chile: pagos QR, EMV, swipe y contactless. Antes, delivery para Banco Estado, Cabal y Club Alvi.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>PHP</span><span>Symfony</span><span>Python</span><span>RabbitMQ</span><span>MongoDB</span><span>React</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">9e0d5ab</span> <span class="refs" aria-hidden="true">(<span class="ref-tag">tag: payments</span>)</span> <span class="commit-role" data-i18n="job6.role">Líder Fullstack</span> @ <span class="commit-org">Geopagos</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job6.dates">feb 2020 – ago 2021</span> · <span data-i18n="job6.loc">Argentina</span></p>
+              <ul>
+                <li data-i18n="job6.b1">Encargado de la vertical Banco de Chile: Payment Core con pagos QR, EMV, swipe y contactless, junto a los equipos de API Gateway y Payment.</li>
+                <li data-i18n="job6.b2">Antes, en el equipo de Delivery: Banco Estado, Cabal, Club Alvi y Banco de Chile, priorizando la calidad del código en soluciones de pagos digitales.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>PHP</span><span>Symfony</span><span>Python</span><span>RabbitMQ</span><span>MongoDB</span><span>React</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://geopagos.com/" target="_blank" rel="noopener">geopagos.com</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">7c3a9f0</span> <span class="commit-role" data-i18n="job7.role">Líder Backend</span> @ <span class="commit-org"><a href="https://www.socialgest.net/es" target="_blank" rel="noopener">SocialGest</a></span></h3>
-            <p class="meta"><span data-i18n="job7.dates">ago 2017 – oct 2019</span> · <span data-i18n="job7.loc">Venezuela</span></p>
-            <ul>
-              <li data-i18n="job7.b1">Módulos de estadísticas, reportes, monitoreo y publicación sobre las APIs de Instagram, Facebook, Twitter y LinkedIn.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>PHP</span><span>Laravel</span><span>Node.js</span><span>Angular</span><span>MongoDB</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">7c3a9f0</span> <span class="commit-role" data-i18n="job7.role">Líder Backend</span> @ <span class="commit-org">SocialGest</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job7.dates">ago 2017 – oct 2019</span> · <span data-i18n="job7.loc">Venezuela</span></p>
+              <ul>
+                <li data-i18n="job7.b1">Módulos de estadísticas, reportes, monitoreo y publicación sobre las APIs de Instagram, Facebook, Twitter y LinkedIn.</li>
+                <li data-i18n="job7.b2">Planifiqué y orienté al equipo de desarrollo aplicando Scrum, destrabando los inconvenientes técnicos del software.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>PHP</span><span>Laravel</span><span>Node.js</span><span>Angular</span><span>MongoDB</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="https://www.socialgest.net/es" target="_blank" rel="noopener">socialgest.net</a></p>
+            </div>
+          </details>
 
-          <article class="commit reveal">
-            <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">1e1c10a</span> <span class="refs" aria-hidden="true">(<span class="ref-tag">tag: first-job</span>)</span> <span class="commit-role" data-i18n="job8.role">Especialista</span> @ <span class="commit-org"><a href="http://www.cne.gov.ve/" target="_blank" rel="noopener">CNE</a></span></h3>
-            <p class="meta"><span data-i18n="job8.dates">oct 2015 – jul 2017</span> · <span data-i18n="job8.loc">Venezuela</span></p>
-            <ul>
-              <li data-i18n="job8.b1">Desarrollo y mantenimiento de software interno, con apoyo al área de redes y seguridad.</li>
-            </ul>
-            <p class="chips" aria-label="Stack"><span>PHP</span><span>C#</span><span>Cisco</span><span>Fortinet</span></p>
-          </article>
+          <details class="commit reveal">
+            <summary>
+              <h3 class="commit-line"><span class="graph" aria-hidden="true">* </span><span class="hash" aria-hidden="true">1e1c10a</span> <span class="refs" aria-hidden="true">(<span class="ref-tag">tag: first-job</span>)</span> <span class="commit-role" data-i18n="job8.role">Especialista</span> @ <span class="commit-org">CNE</span><span class="disc" aria-hidden="true"></span></h3>
+            </summary>
+            <div class="show-body">
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Author:</span> Nelson Caicedo</p>
+              <p class="show-meta"><span class="gitkey" aria-hidden="true">Date:</span> <span data-i18n="job8.dates">oct 2015 – jul 2017</span> · <span data-i18n="job8.loc">Venezuela</span></p>
+              <ul>
+                <li data-i18n="job8.b1">Desarrollo y mantenimiento de software interno, con apoyo al área de redes y seguridad.</li>
+                <li data-i18n="job8.b2">Pasantía previa: sistema de acreditación del personal participante en procesos electorales.</li>
+              </ul>
+              <p class="chips" aria-label="Stack"><span>PHP</span><span>C#</span><span>Cisco</span><span>Fortinet</span></p>
+              <p class="show-url"><span class="gitkey" aria-hidden="true">url:</span> <a href="http://www.cne.gov.ve/" target="_blank" rel="noopener">cne.gov.ve</a></p>
+            </div>
+          </details>
 
         </div>
       </section>

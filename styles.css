@@ -161,7 +161,25 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 }
 
 .commit { padding: 0 0 0 clamp(0.9rem, 3vw, 1.6rem); position: relative; }
-.commit + .commit { margin-top: 2.2rem; }
+.commit + .commit { margin-top: 1.4rem; }
+.commit[open] + .commit, .commit[open] { margin-top: 2rem; }
+.commit[open]:first-child { margin-top: 0; }
+
+.commit summary { list-style: none; cursor: pointer; border-radius: 4px; }
+.commit summary::-webkit-details-marker { display: none; }
+.commit summary:hover { background: rgba(30, 41, 57, 0.45); }
+
+.disc { color: var(--dim); font-weight: 400; margin-left: 0.6rem; white-space: nowrap; }
+.disc::before { content: "[+]"; }
+.commit[open] .disc::before { content: "[-]"; }
+
+.show-body { margin-top: 0.6rem; }
+.show-meta { color: var(--dim); font-size: 0.8125rem; }
+.gitkey { display: inline-block; min-width: 4.2rem; }
+.show-url { margin-top: 0.8rem; font-size: 0.8125rem; }
+.show-url .gitkey { color: var(--dim); }
+
+.exp-hint { margin-top: 0.6rem; margin-bottom: 1.2rem; font-size: 0.8125rem; }
 
 .commit::before {
   content: "";
@@ -179,9 +197,6 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .ref-tag { color: var(--magenta); }
 .commit-role { font-weight: 800; color: var(--text); }
 .commit-org { color: var(--cyan); font-weight: 600; }
-.commit-org a { color: inherit; text-decoration-color: rgba(103, 224, 245, 0.45); }
-
-.commit .meta { color: var(--dim); font-size: 0.8125rem; margin-top: 0.15rem; }
 
 .commit ul { list-style: none; margin-top: 0.6rem; max-width: 68ch; }
 .commit li { padding-left: 1.1rem; position: relative; }
@@ -233,6 +248,16 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 
 .prose p + p { margin-top: 0.8rem; }
 .prose { max-width: 68ch; }
+
+/* ---------- markdown crudo (cat about.md) ---------- */
+
+.md-h { font-weight: 800; margin-bottom: 0.8rem; }
+.md-tok { color: var(--dim); font-weight: 400; }
+.md-list { list-style: none; margin-top: 0.9rem; }
+.md-list li { padding-left: 1.1rem; position: relative; }
+.md-list li + li { margin-top: 0.55rem; }
+.md-list li::before { content: "-"; position: absolute; left: 0; color: var(--green); }
+.md-list strong { color: var(--cyan); font-weight: 600; }
 
 /* ---------- Motion: tipeo del hero ---------- */
 
