@@ -19,9 +19,9 @@
 - **Outputs:** bloques indentados bajo el comando. Comentarios con `#` en gris.
 - **Experiencia:** formato `git log --graph`: `* <hash> (decoración)` en amarillo/magenta, detalles indentados.
 - **Stack:** listado tipo `ls`/tree con directorios en cyan.
-- **Chips de tecnología:** tokens ANSI con fondo `#18branch2233`-tinte y borde 1px, 4px radius.
+- **Chips de tecnología:** tokens ANSI con fondo `rgba(30, 41, 57, 0.35)` y borde 1px `#1e2939`, 4px radius.
 - **Links:** cyan subrayado con offset; hover invierte (fondo cyan, texto fondo-terminal). Focus visible: outline 2px cyan.
-- **Toggle idioma:** en la titlebar, estilo `LANG=es_ES` / `LANG=en_US`.
+- **Toggle idioma:** en la titlebar, estilo `LANG= es | en` (el activo en verde invertido).
 
 ## Motion
 

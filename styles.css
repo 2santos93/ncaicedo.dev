@@ -28,6 +28,7 @@ body {
     var(--desk);
   color: var(--text);
   font-family: var(--mono);
+  font-variant-ligatures: none;
   font-size: 15px;
   font-size-adjust: from-font;
   line-height: 1.7;
@@ -90,7 +91,7 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .lang-switch button {
   font: inherit; color: var(--dim);
   background: none; border: 1px solid transparent; border-radius: 4px;
-  padding: 0.1rem 0.45rem; cursor: pointer;
+  padding: 0.35rem 0.6rem; cursor: pointer;
 }
 .lang-switch button:hover { color: var(--text); border-color: var(--border); }
 .lang-switch button[aria-pressed="true"] {
@@ -170,7 +171,7 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 }
 
 .commit-line { font-size: 1rem; font-weight: 400; line-height: 1.6; }
-.graph { color: var(--border); }
+.graph { color: var(--dim); }
 .hash { color: var(--yellow); }
 .refs { color: var(--yellow); }
 .ref-head { color: var(--cyan); font-weight: 600; }
@@ -178,6 +179,7 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 .ref-tag { color: var(--magenta); }
 .commit-role { font-weight: 800; color: var(--text); }
 .commit-org { color: var(--cyan); font-weight: 600; }
+.commit-org a { color: inherit; text-decoration-color: rgba(103, 224, 245, 0.45); }
 
 .commit .meta { color: var(--dim); font-size: 0.8125rem; margin-top: 0.15rem; }
 
@@ -222,7 +224,12 @@ a:hover { background: var(--cyan); color: var(--term); text-decoration: none; }
 }
 .linkedin-link:hover, .linkedin-link:focus-visible { background: var(--cyan); color: var(--term); }
 
-.exit .colophon { color: var(--dim); font-size: 0.8125rem; margin-top: 0.5rem; }
+.exit {
+  padding: 0 clamp(1rem, 4vw, 3.25rem) clamp(1.5rem, 4vw, 3rem);
+  margin-top: clamp(1.75rem, 4vw, 2rem);
+}
+.exit .process-done { color: var(--dim); margin-top: 0.3rem; }
+.exit .colophon { color: var(--dim); font-size: 0.8125rem; margin-top: 1.2rem; }
 
 .prose p + p { margin-top: 0.8rem; }
 .prose { max-width: 68ch; }

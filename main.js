@@ -45,7 +45,9 @@
       'edu.langs': 'español (nativo) · inglés (intermedio)',
       'contact.hint': '¿Un rol, un proyecto, una duda sobre desarrollo AI-first? Hablemos.',
       'exit.msg': 'Sesión guardada. Gracias por pasar.',
-      'exit.colophon': '© 2026 Nelson Caicedo · HTML, CSS y JS a mano. Cero frameworks.',
+      'exit.process': '[Proceso completado]',
+      'exit.colophon': '© 2026 Nelson Caicedo',
+      'nav.aria': 'Secciones',
       '_title': 'Nelson Caicedo — Fullstack Lead',
       '_desc': 'Nelson Caicedo · Fullstack Lead · 10+ años construyendo productos: microservicios, event-driven y desarrollo AI-first con Claude Code y MCP.'
     },
@@ -87,7 +89,9 @@
       'edu.langs': 'Spanish (native) · English (intermediate)',
       'contact.hint': 'A role, a project, a question about AI-first development? Let’s talk.',
       'exit.msg': 'Session saved. Thanks for stopping by.',
-      'exit.colophon': '© 2026 Nelson Caicedo · Handmade HTML, CSS and JS. Zero frameworks.',
+      'exit.process': '[Process completed]',
+      'exit.colophon': '© 2026 Nelson Caicedo',
+      'nav.aria': 'Sections',
       '_title': 'Nelson Caicedo — Fullstack Lead',
       '_desc': 'Nelson Caicedo · Fullstack Lead · 10+ years building products: microservices, event-driven architectures and AI-first development with Claude Code and MCP.'
     }
@@ -102,6 +106,8 @@
     document.title = dict._title;
     var meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', dict._desc);
+    var heroNav = document.getElementById('hero-nav');
+    if (heroNav) heroNav.setAttribute('aria-label', dict['nav.aria']);
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var key = el.getAttribute('data-i18n');
       if (dict[key] !== undefined) el.textContent = dict[key];
