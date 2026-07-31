@@ -62,8 +62,8 @@
       'exit.msg': 'Sesión guardada. Gracias por pasar.',
       'exit.process': '[Proceso completado]',
       'exit.colophon': '© 2026 Nelson Caicedo',
-      '_title': 'Nelson Caicedo — Fullstack Lead',
-      '_desc': 'Nelson Caicedo · Fullstack Lead · 10+ años construyendo productos: microservicios, event-driven y desarrollo AI-first con Claude Code y MCP.'
+      '_title': 'Nelson Caicedo — Fullstack Developer & Tech Lead',
+      '_desc': 'Nelson Caicedo · Fullstack Developer & Tech Lead · 10+ años construyendo productos: microservicios, event-driven y desarrollo AI-first con Claude Code y MCP.'
     },
     en: {
       'skip': 'Skip to content',
@@ -120,8 +120,8 @@
       'exit.msg': 'Session saved. Thanks for stopping by.',
       'exit.process': '[Process completed]',
       'exit.colophon': '© 2026 Nelson Caicedo',
-      '_title': 'Nelson Caicedo — Fullstack Lead',
-      '_desc': 'Nelson Caicedo · Fullstack Lead · 10+ years building products: microservices, event-driven architectures and AI-first development with Claude Code and MCP.'
+      '_title': 'Nelson Caicedo — Fullstack Developer & Tech Lead',
+      '_desc': 'Nelson Caicedo · Fullstack Developer & Tech Lead · 10+ years building products: microservices, event-driven architectures and AI-first development with Claude Code and MCP.'
     }
   };
 
