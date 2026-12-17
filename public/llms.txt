@@ -1,0 +1,53 @@
+# Nelson Caicedo
+
+> Ingeniero de Sistemas con más de 10 años desarrollando productos y liderando equipos de backend y frontend en salud, fintech, e-commerce y redes sociales. Hoy lidero la adopción de agentes de IA en el desarrollo de software de Invox Medical: un sistema de agentes con Claude Code y servidores MCP que cubre todo el ciclo, del análisis a la entrega, con controles de calidad y seguridad. Experiencia en microservicios, arquitecturas orientadas a eventos, microfrontends y cloud (AWS, GCP), con equipos internacionales.
+
+- Perfil: https://ncaicedo.dev/
+- CV completo: https://ncaicedo.dev/cv/
+- English version: https://ncaicedo.dev/en/
+- LinkedIn: https://www.linkedin.com/in/ncaicedo93/
+
+## Lo que sé hacer
+
+- Poner la IA a trabajar dentro de un equipo: Diseño sistemas de agentes que analizan, programan y prueban, con frenos para que no rompan nada y una persona aprobando lo importante. Proyectos: Invox, FLUVIP.
+- Liderar equipos hasta entregar: He dirigido equipos de backend, frontend, QA y DevOps: desde el primer MVP hasta que el producto sigue creciendo. Proyectos: Walmart, Geopagos, FLUVIP, SocialGest.
+- Partir sistemas grandes en piezas pequeñas: Microservicios, eventos y microfrontends: piezas que se cambian por separado, para que un arreglo no obligue a tocarlo todo. Proyectos: Walmart, Nikon USA, Santander, Adelco.
+- Software donde un error sale caro: Cobros de bancos, productos de banca, datos de pacientes y elecciones: sitios donde la calidad y la seguridad no se negocian. Proyectos: Geopagos, Santander, Invox, CNE.
+
+## Proyectos
+
+- [Invox Medical (Sep 2026 – hoy)](https://ncaicedo.dev/proyectos/invox-medical/): Los médicos dictan y la plataforma escribe el informe. Yo me encargo de que el equipo construya más rápido usando agentes de IA.
+- [Scalian – Banco Santander (Dic 2025 – Abr 2026)](https://ncaicedo.dev/proyectos/banco-santander/): Productos internos de Santander (Jerarquías, LEM y FEM) sobre microservicios y microfrontends.
+- [FLUVIP (Oct 2023 – Jul 2026)](https://ncaicedo.dev/proyectos/fluvip/): Una plataforma que conecta marcas con influencers. Dirigí a los equipos de backend y frontend.
+- [Nikon USA (Nov 2023 – Mar 2024)](https://ncaicedo.dev/proyectos/nikon-usa/): Pasé la tienda online de Nikon USA a una arquitectura nueva, con equipos de EE. UU., India y Argentina.
+- [Adelco (Jul – Nov 2023)](https://ncaicedo.dev/proyectos/adelco/): El backend de la tienda online, la app y el sistema de ventas de un gran distribuidor chileno.
+- [Walmart Chile (Sep 2021 – Jun 2023)](https://ncaicedo.dev/proyectos/walmart-chile/): El sistema con el que Walmart Chile importa mercadería. Lideré el equipo durante el MVP y lo que vino después.
+- [Geopagos (Feb 2020 – Ago 2021)](https://ncaicedo.dev/proyectos/geopagos/): Pagos con tarjeta y QR para bancos. Lideré la parte de Banco de Chile.
+- [SocialGest (Ago 2017 – Oct 2019)](https://ncaicedo.dev/proyectos/socialgest/): Una herramienta para gestionar redes sociales. Aquí dirigí mi primer equipo.
+- [Consejo Nacional Electoral (Oct 2015 – Jul 2017)](https://ncaicedo.dev/proyectos/consejo-nacional-electoral/): Mi primer trabajo: el sistema que acreditaba al personal de las elecciones.
+
+# Nelson Caicedo (English)
+
+> Systems Engineer with 10+ years building products and leading backend and frontend teams in healthcare, fintech, e-commerce and social media. I currently lead AI-agent adoption in software development at Invox Medical: an agent system built on Claude Code and MCP servers that covers the full cycle, from analysis to delivery, with quality and safety controls. Experienced in microservices, event-driven architectures, micro-frontends and cloud (AWS, GCP), with international teams.
+
+- Profile: https://ncaicedo.dev/en/
+- Full CV: https://ncaicedo.dev/en/cv/
+
+## What I do well
+
+- Putting AI to work inside a team: I design agent systems that analyse, write code and test, with brakes so they cannot break anything and a person approving what matters. Projects: Invox, FLUVIP.
+- Leading teams all the way to delivery: I have led backend, frontend, QA and DevOps teams, from the first MVP to a product that keeps growing. Projects: Walmart, Geopagos, FLUVIP, SocialGest.
+- Breaking big systems into small pieces: Microservices, events and micro-frontends: pieces that change on their own, so one fix does not mean touching everything. Projects: Walmart, Nikon USA, Santander, Adelco.
+- Software where a mistake is expensive: Bank payments, banking products, patient data and elections: places where quality and security are not negotiable. Projects: Geopagos, Santander, Invox, CNE.
+
+## Projects
+
+- [Invox Medical (Sep 2026 – today)](https://ncaicedo.dev/en/projects/invox-medical/): Doctors dictate and the platform writes the report. My job is to help the team build faster with AI agents.
+- [Scalian – Banco Santander (Dec 2025 – Apr 2026)](https://ncaicedo.dev/en/projects/banco-santander/): Internal Santander products (Hierarchies, LEM and FEM) built on microservices and micro-frontends.
+- [FLUVIP (Oct 2023 – Jul 2026)](https://ncaicedo.dev/en/projects/fluvip/): A platform that connects brands with influencers. I led the backend and frontend teams.
+- [Nikon USA (Nov 2023 – Mar 2024)](https://ncaicedo.dev/en/projects/nikon-usa/): I moved Nikon USA's online store to a new architecture, with teams in the US, India and Argentina.
+- [Adelco (Jul – Nov 2023)](https://ncaicedo.dev/en/projects/adelco/): The backend for the online store, the app and the sales system of a large Chilean distributor.
+- [Walmart Chile (Sep 2021 – Jun 2023)](https://ncaicedo.dev/en/projects/walmart-chile/): The system Walmart Chile uses to import merchandise. I led the team through the MVP and what came after.
+- [Geopagos (Feb 2020 – Aug 2021)](https://ncaicedo.dev/en/projects/geopagos/): Card and QR payments for banks. I led the Banco de Chile work.
+- [SocialGest (Aug 2017 – Oct 2019)](https://ncaicedo.dev/en/projects/socialgest/): A tool for managing social media. This is where I led my first team.
+- [National Electoral Council (Oct 2015 – Jul 2017)](https://ncaicedo.dev/en/projects/consejo-nacional-electoral/): My first job: the system that accredited election staff.

@@ -1,9 +1,13 @@
 {
-  // Config del Worker que sirve ncaicedo.dev (estático puro)
+  // Worker that serves ncaicedo.dev: static files in ./public, plus redirects and security headers (src/worker.js)
   "name": "ncaicedo-dev",
   "compatibility_date": "2026-07-30",
+  "main": "src/worker.js",
   "assets": {
-    "directory": "./"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
   },
   "workers_dev": true,
   "routes": [

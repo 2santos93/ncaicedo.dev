@@ -1,0 +1,4 @@
+Contact: https://www.linkedin.com/in/ncaicedo93/
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://ncaicedo.dev/.well-known/security.txt
